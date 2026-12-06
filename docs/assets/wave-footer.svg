@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" role="img" aria-label="YatraMind Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b2035"/>
+      <stop offset="50%" stop-color="#159c91"/>
+      <stop offset="100%" stop-color="#f4a261"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#159c91" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#102c46" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,45 C300,90 600,5 900,52 C1050,74 1140,42 1200,48 L1200,110 L0,110 Z;
+              M0,58 C320,12 620,86 920,38 C1060,16 1140,62 1200,42 L1200,110 L0,110 Z;
+              M0,45 C300,90 600,5 900,52 C1050,74 1140,42 1200,48 L1200,110 L0,110 Z"/>
+  </path>
+  <path fill="url(#waveGrad1)" opacity="0.92">
+    <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+      values="M0,62 C260,22 580,96 880,48 C1040,22 1140,70 1200,58 L1200,110 L0,110 Z;
+              M0,50 C280,92 590,18 900,68 C1050,88 1140,36 1200,55 L1200,110 L0,110 Z;
+              M0,62 C260,22 580,96 880,48 C1040,22 1140,70 1200,58 L1200,110 L0,110 Z"/>
+  </path>
+</svg>

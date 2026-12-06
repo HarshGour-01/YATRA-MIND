@@ -1,0 +1,13 @@
+{
+  "include": ["backend/app", "backend/alembic", "backend/tests"],
+  "exclude": ["**/__pycache__", "**/.pytest_cache"],
+  "extraPaths": ["backend"],
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "extraPaths": ["backend"]
+    }
+  ],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic"
+}
