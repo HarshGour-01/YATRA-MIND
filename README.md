@@ -205,3 +205,35 @@ Every data/provider surface distinguishes **`LIVE`**, **`CACHED`**, **`ESTIMATED
   <p>Built with care for thoughtful journeys — <strong>YatraMind</strong></p>
   <img src="docs/assets/wave-footer.svg" alt="YatraMind Animated Footer Wave" width="100%" />
 </div>
+
+---
+
+## 🖼️ Original Manus Image Assets
+
+The full-source archive includes **22 original image objects** from the Manus project storage export. Preserve their original object paths under:
+
+```text
+public/
+└── manus-storage/
+    └── async-images/
+        ├── NZDrbt9HZP1wEjxYQBrSGu/
+        ├── cVLrNadCUXPEZkUvpDmsjh/
+        ├── e8vklfFToESeoDlUPKsEbn/
+        ├── fDzmm6MQLtQFdbsSLxz26a/
+        ├── h5s31nVDfnbUDH3DgZGGmR/
+        └── vgvl0ItQAopb45wVFfRNqr/
+```
+
+The source archive stores these objects under `assets/manus-storage/`; Next.js only serves static files from `public/`. When restoring from the archive, copy the complete `assets/manus-storage/` directory into `public/manus-storage/` without changing the object names. This makes references such as `/manus-storage/async-images/<object-id>/image-1.webp` resolve locally.
+
+**Legacy MIME note:** eight objects have an `.webp` filename but contain SVG data (as documented in `ASSET_CONTENT_TYPES.txt`). Do not blindly treat every `.webp` file as WebP. Preserve the original bytes and serve these legacy files with the correct SVG content type, or migrate them deliberately with matching reference updates. The 14 actual WebP images in the archive were decoded successfully during archive inspection.
+
+The source archive also includes `ARCHIVE_README.txt` and `ASSET_CONTENT_TYPES.txt` as provenance/inventory notes. OpenStreetMap tiles are fetched dynamically and are not bundled project-owned images.
+
+## 🔒 Repository & Secret Hygiene
+
+- Keep real `.env` files, API keys, OAuth secrets, database credentials, and provider tokens out of Git.
+- Start from `.env.example`; all values there are placeholders or documented local defaults.
+- Never claim demo prices, sample availability, map pins, or booking previews are live supplier data.
+- Keep the original UI and page structure intact when restoring assets; fix missing asset paths rather than replacing the design with unrelated placeholder artwork.
+
