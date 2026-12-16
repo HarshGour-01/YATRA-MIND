@@ -8,11 +8,11 @@ import { DataBadge } from "@/components/data-badge";
 import { useDemo } from "@/components/demo-provider";
 
 const destinations = [
-  { name: "Jaipur", region: "Rajasthan, India", copy: "Amber mornings, pink-city lanes, and craft traditions around every corner.", vibe: "Culture", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-1.webp", budget: "Illustrative budget varies by travel style" },
-  { name: "Manali", region: "Himachal Pradesh, India", copy: "Pine-scented trails, mountain air, and a slower pace above the valley.", vibe: "Mountains", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-2.webp", budget: "Illustrative budget varies by travel style" },
-  { name: "Goa", region: "Western India", copy: "Quiet shorelines, local kitchens, and long afternoons near the sea.", vibe: "Coast", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-3.webp", budget: "Illustrative budget varies by travel style" },
-  { name: "Kerala", region: "Southern India", copy: "Backwaters, spice gardens, and green landscapes to explore slowly.", vibe: "Nature", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-4.webp", budget: "Illustrative budget varies by travel style" },
-  { name: "Udaipur", region: "Rajasthan, India", copy: "A lakeside city of courtyards, pale stone, and evening reflections.", vibe: "Heritage", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-5.webp", budget: "Illustrative budget varies by travel style" }
+  { name: "Jaipur", region: "Rajasthan, India", copy: "Amber mornings, pink-city lanes, and craft traditions around every corner.", vibe: "Culture", image: "/images/destination-jaipur.svg", budget: "Illustrative budget varies by travel style" },
+  { name: "Manali", region: "Himachal Pradesh, India", copy: "Pine-scented trails, mountain air, and a slower pace above the valley.", vibe: "Mountains", image: "/images/destination-manali.svg", budget: "Illustrative budget varies by travel style" },
+  { name: "Goa", region: "Western India", copy: "Quiet shorelines, local kitchens, and long afternoons near the sea.", vibe: "Coast", image: "/images/destination-goa.svg", budget: "Illustrative budget varies by travel style" },
+  { name: "Kerala", region: "Southern India", copy: "Backwaters, spice gardens, and green landscapes to explore slowly.", vibe: "Nature", image: "/images/destination-kerala.svg", budget: "Illustrative budget varies by travel style" },
+  { name: "Udaipur", region: "Rajasthan, India", copy: "A lakeside city of courtyards, pale stone, and evening reflections.", vibe: "Heritage", image: "/images/destination-udaipur.svg", budget: "Illustrative budget varies by travel style" }
 ];
 
 export default function ExplorePage() {

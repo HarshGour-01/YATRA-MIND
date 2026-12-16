@@ -8,13 +8,13 @@ import { ArrowDownRight, ArrowRight, ArrowUpRight, CalendarDays, Check, ChevronR
 import { DataBadge } from "@/components/data-badge";
 import { useDemo } from "@/components/demo-provider";
 
-const heroImage = "/manus-storage/async-images/h5s31nVDfnbUDH3DgZGGmR/image-1.webp";
+const heroImage = "/images/travel-hero.svg";
 const places = [
-  { name: "Manali", detail: "Pine trails & mountain air", region: "Himachal Pradesh", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-2.webp", temp: "Highlands" },
-  { name: "Jaipur", detail: "Pink streets, timeless craft", region: "Rajasthan", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-1.webp", temp: "Culture" },
-  { name: "Goa", detail: "Slow mornings by the sea", region: "Western India", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-3.webp", temp: "Coast" },
-  { name: "Kerala", detail: "Backwaters & green horizons", region: "Southern India", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-4.webp", temp: "Nature" },
-  { name: "Udaipur", detail: "Lakeside palaces at dusk", region: "Rajasthan", image: "/manus-storage/async-images/e8vklfFToESeoDlUPKsEbn/image-5.webp", temp: "Heritage" }
+  { name: "Manali", detail: "Pine trails & mountain air", region: "Himachal Pradesh", image: "/images/destination-manali.svg", temp: "Highlands" },
+  { name: "Jaipur", detail: "Pink streets, timeless craft", region: "Rajasthan", image: "/images/destination-jaipur.svg", temp: "Culture" },
+  { name: "Goa", detail: "Slow mornings by the sea", region: "Western India", image: "/images/destination-goa.svg", temp: "Coast" },
+  { name: "Kerala", detail: "Backwaters & green horizons", region: "Southern India", image: "/images/destination-kerala.svg", temp: "Nature" },
+  { name: "Udaipur", detail: "Lakeside palaces at dusk", region: "Rajasthan", image: "/images/destination-udaipur.svg", temp: "Heritage" }
 ];
 const features = [
   { icon: Sparkles, title: "AI travel planner", copy: "Share the feeling you’re after. Get a thoughtful starting point for the whole trip." },

@@ -71,7 +71,7 @@ export default function SignInPage() {
       <div className="mt-7 flex items-start gap-2 border-t border-line pt-5 text-[10px] leading-5 text-muted"><ShieldCheck size={14} className="mt-0.5 shrink-0 text-teal" /> Sign-in is handled securely by Manus. YatraMind does not ask for or store your Manus password.</div>
     </div>
     <div className="relative hidden min-h-[540px] overflow-hidden rounded-[30px] bg-navy lg:block">
-      <Image src="/manus-storage/async-images/h5s31nVDfnbUDH3DgZGGmR/image-1.webp" alt="Travel scenery from mountains to a warm heritage city" width={1100} height={900} unoptimized className="absolute inset-0 h-full w-full object-cover opacity-80" />
+      <Image src="/images/travel-hero.svg" alt="Travel scenery from mountains to a warm heritage city" width={1100} height={900} unoptimized className="absolute inset-0 h-full w-full object-cover opacity-80" />
       <div className="absolute inset-0 bg-gradient-to-t from-navy-deep/90 via-navy/20 to-navy/10" />
       <div className="absolute bottom-0 left-0 right-0 p-10 text-white"><span className="rounded-full border border-white/25 bg-white/10 px-3 py-1.5 text-[9px] font-extrabold uppercase tracking-[.15em] text-[#bcf0e6]">Your travel, with more clarity</span><h2 className="mt-5 max-w-lg text-4xl font-extrabold leading-tight tracking-[-.05em]">A good plan gives you more room to wander.</h2><p className="mt-3 max-w-md text-sm leading-6 text-white/70">Bring your ideas, budget, and itinerary into one calm place. Keep your choices yours.</p><div className="mt-7 flex items-center gap-2 text-xs font-bold text-white/70"><Compass size={15} className="text-[#a3e5d8]" /> Discover · Plan · Explore</div></div>
     </div>
